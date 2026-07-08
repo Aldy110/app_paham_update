@@ -1,0 +1,92 @@
+[
+  {
+    "category": "bantuan sosial",
+    "keywords": ["bantuan sosial", "bansos", "bantuan", "dtks", "keluarga penerima manfaat", "kpm"],
+    "summary": [
+      "Surat berkaitan dengan informasi bantuan sosial untuk masyarakat.",
+      "Periksa nama penerima, jadwal, lokasi, dan persyaratan yang tertulis.",
+      "Pastikan informasi dikonfirmasi melalui kantor desa, kelurahan, atau dinas terkait."
+    ]
+  },
+  {
+    "category": "BLT",
+    "keywords": ["blt desa", "blt", "dana desa", "bantuan langsung tunai", "penerima blt"],
+    "summary": [
+      "Surat berkaitan dengan Bantuan Langsung Tunai dari desa.",
+      "Warga biasanya diminta memperhatikan jadwal pencairan dan data penerima.",
+      "Bawa dokumen identitas sesuai arahan resmi dari pemerintah desa."
+    ]
+  },
+  {
+    "category": "pendidikan",
+    "keywords": ["sekolah", "pendidikan", "siswa", "murid", "orang tua", "rapat sekolah", "tahun ajaran"],
+    "summary": [
+      "Surat berkaitan dengan kegiatan atau informasi pendidikan.",
+      "Perhatikan tanggal, tempat, peserta, dan keperluan yang diminta.",
+      "Konfirmasi ke pihak sekolah jika ada bagian surat yang belum jelas."
+    ]
+  },
+  {
+    "category": "KIP",
+    "keywords": ["kip", "kartu indonesia pintar", "pip", "program indonesia pintar", "bantuan pendidikan"],
+    "summary": [
+      "Surat berkaitan dengan bantuan pendidikan KIP atau PIP.",
+      "Periksa data siswa, status penerima, dan jadwal pengurusan atau pencairan.",
+      "Gunakan informasi dari sekolah atau kanal resmi untuk memastikan kelengkapan dokumen."
+    ]
+  },
+  {
+    "category": "beasiswa",
+    "keywords": ["beasiswa", "penerima beasiswa", "seleksi beasiswa", "pendaftaran beasiswa", "prestasi"],
+    "summary": [
+      "Surat berkaitan dengan informasi pendaftaran atau penerimaan beasiswa.",
+      "Perhatikan syarat, tenggat waktu, dan dokumen yang harus dikumpulkan.",
+      "Pastikan sumber informasi berasal dari lembaga penyelenggara resmi."
+    ]
+  },
+  {
+    "category": "BPJS",
+    "keywords": ["bpjs", "jaminan kesehatan", "jkn", "kis", "iuran bpjs", "peserta bpjs"],
+    "summary": [
+      "Surat berkaitan dengan layanan atau kepesertaan BPJS.",
+      "Periksa nomor peserta, status layanan, jadwal, dan kebutuhan administrasi.",
+      "Konfirmasi informasi melalui kantor BPJS, fasilitas kesehatan, atau kanal resmi."
+    ]
+  },
+  {
+    "category": "kesehatan",
+    "keywords": ["kesehatan", "posyandu", "puskesmas", "vaksin", "imunisasi", "pemeriksaan kesehatan"],
+    "summary": [
+      "Surat berkaitan dengan kegiatan atau layanan kesehatan masyarakat.",
+      "Perhatikan jadwal, lokasi, kelompok sasaran, dan hal yang perlu dibawa.",
+      "Ikuti arahan dari puskesmas, posyandu, atau petugas kesehatan resmi."
+    ]
+  },
+  {
+    "category": "pajak",
+    "keywords": ["pajak", "npwp", "spt", "pbb", "wajib pajak", "kantor pajak"],
+    "summary": [
+      "Surat berkaitan dengan informasi atau administrasi perpajakan.",
+      "Periksa jenis pajak, tanggal batas, nomor dokumen, dan instruksi pembayaran.",
+      "Pastikan pembayaran atau pelaporan dilakukan melalui kanal resmi perpajakan."
+    ]
+  },
+  {
+    "category": "administrasi desa",
+    "keywords": ["administrasi desa", "surat keterangan", "kantor desa", "kelurahan", "rt", "rw", "domisili"],
+    "summary": [
+      "Surat berkaitan dengan layanan administrasi desa atau kelurahan.",
+      "Perhatikan dokumen pendukung, jadwal pelayanan, dan pihak yang harus ditemui.",
+      "Konfirmasi persyaratan ke kantor desa, kelurahan, RT, atau RW setempat."
+    ]
+  },
+  {
+    "category": "undangan pemerintah",
+    "keywords": ["undangan", "pemerintah", "rapat", "sosialisasi", "musyawarah", "hadir", "kegiatan resmi"],
+    "summary": [
+      "Surat berisi undangan kegiatan dari instansi atau perangkat pemerintah.",
+      "Perhatikan waktu, tempat, agenda, dan siapa yang diminta hadir.",
+      "Pastikan undangan sesuai dengan stempel, kop surat, atau kontak resmi penyelenggara."
+    ]
+  }
+]

@@ -21,6 +21,14 @@ Tahap Scan Surat + OCR selesai:
 - Halaman hasil pembacaan surat
 - Error handling untuk teks kosong atau gambar yang tidak terbaca
 
+Tahap Analisis Surat selesai:
+
+- Knowledge Base lokal di `assets/data/knowledge_base.json`
+- Analisis rule-based tanpa AI API
+- Matching keyword dari teks OCR
+- Halaman hasil analisis berisi kategori surat dan 3 poin ringkasan
+- Pesan fallback jika kategori tidak ditemukan
+
 ## Menjalankan
 
 Pastikan Flutter sudah terpasang, lalu jalankan:
